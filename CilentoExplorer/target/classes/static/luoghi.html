@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Luoghi di interesse | Cilento Explorer</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/navbar.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="nav-container"><a class="site-brand" href="/index.html"
+                aria-label="Cilento Explorer, torna alla homepage"><img src="/img/logo-cilento.svg" alt="" width="52"
+                    height="52"><span class="brand-copy"><strong>Cilento Explorer</strong><small>NATURA · STORIA ·
+                        ESPERIENZE</small></span></a><button class="menu-toggle" type="button" aria-expanded="false"
+                aria-controls="site-nav" aria-label="Apri il menu">☰</button>
+            <nav class="site-nav" id="site-nav" aria-label="Navigazione principale"><a href="/index.html"
+                    data-nav="home">Home</a><a href="/luoghi.html" data-nav="luoghi">Luoghi</a><a href="/attivita.html"
+                    data-nav="attivita">Attività</a><a href="/prenotazione.html" data-nav="prenotazione"
+                    class="nav-cta">Prenota ora <span aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main>
+        <h1>Esplora il Cilento</h1>
+        <p class="muted">Scopri il patrimonio archeologico, i borghi, la natura e la costa.</p>
+        <section class="catalog-filters" aria-label="Filtri luoghi">
+            <label for="search">Cerca un luogo <input id="search" type="search" placeholder="Nome o località"></label>
+            <label for="category">Categoria <select id="category">
+                    <option value="">Tutte le categorie</option>
+                </select></label>
+        </section>
+        <p id="catalog-count" class="muted" aria-live="polite"></p>
+        <div id="results" class="grid" aria-live="polite"></div>
+    </main>
+        <footer class="home-footer">Cilento Explorer <span>·</span> 2026</footer>
+    <script src="/js/luoghi.js" defer></script>
+</body>
+
+</html>

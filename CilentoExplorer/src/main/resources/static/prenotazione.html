@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/navbar.js" defer></script>
+    <title>Prenota un'esperienza | Cilento Explorer</title>
+</head>
+
+<body class="booking-page">
+    <header class="site-header">
+        <div class="nav-container"><a class="site-brand" href="/index.html"
+                aria-label="Cilento Explorer, torna alla homepage"><img src="/img/logo-cilento.svg" alt="" width="52"
+                    height="52"><span class="brand-copy"><strong>Cilento Explorer</strong><small>NATURA · STORIA ·
+                        ESPERIENZE</small></span></a><button class="menu-toggle" type="button" aria-expanded="false"
+                aria-controls="site-nav" aria-label="Apri il menu">☰</button>
+            <nav class="site-nav" id="site-nav" aria-label="Navigazione principale"><a href="/index.html"
+                    data-nav="home">Home</a><a href="/luoghi.html" data-nav="luoghi">Luoghi</a><a href="/attivita.html"
+                    data-nav="attivita">Attività</a><a href="/prenotazione.html" data-nav="prenotazione"
+                    class="nav-cta">Prenota ora <span aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main class="booking-main">
+        <section class="booking-heading"><span class="experience-kicker dark">IL TUO PROSSIMO RICORDO</span>
+            <h1>La tua avventura <em>inizia qui.</em></h1>
+            <p>Scegli l'esperienza, trova l'orario ideale e completa la prenotazione in pochi passaggi.</p>
+        </section>
+        <div class="booking-layout">
+            <section class="booking-form-shell" aria-label="Modulo di prenotazione">
+                <div class="booking-form-intro"><span class="booking-step-label">PRENOTAZIONE ESPERIENZA</span>
+                    <h2>Organizza la tua visita</h2>
+                    <p>Compila i campi richiesti per riservare il tuo posto.</p>
+                </div>
+                <form id="form" class="form booking-form">
+                    <div class="booking-form-section">
+                        <div class="booking-section-title"><span class="booking-section-number">01</span>
+                            <div>
+                                <h3>Scegli la tua esperienza</h3>
+                                <p>Attività, data e fascia oraria</p>
+                            </div>
+                        </div>
+                        <div class="booking-fields"><label>Attività<select id="attivita" required>
+                                    <option value="">Caricamento...</option>
+                                </select></label><label>Data della visita<input id="dataVisita" type="date"
+                                    required></label>
+                            <fieldset class="slot-fieldset">
+                                <legend>Orari disponibili</legend>
+                                <div id="orari" class="slot-grid" aria-live="polite">Seleziona un’attività e una data.
+                                </div>
+                            </fieldset><input type="hidden" name="idSessione" id="sessione" required>
+                        </div>
+                    </div>
+                    <div class="booking-form-section">
+                        <div class="booking-section-title"><span class="booking-section-number">02</span>
+                            <div>
+                                <h3>Partecipanti</h3>
+                                <p>Indica per quante persone stai prenotando</p>
+                            </div>
+                        </div>
+                        <div class="booking-fields"><label>Numero di partecipanti<input name="numeroPartecipanti"
+                                    type="number" min="1" value="1" required></label></div>
+                    </div>
+                    <div class="booking-form-section">
+                        <div class="booking-section-title"><span class="booking-section-number">03</span>
+                            <div>
+                                <h3>I tuoi dati</h3>
+                                <p>Saranno riportati nel riepilogo della prenotazione</p>
+                            </div>
+                        </div>
+                        <div class="booking-fields booking-fields-two"><label>Nome<input name="nome"
+                                    autocomplete="given-name" required maxlength="100"
+                                    placeholder="Il tuo nome"></label><label>Cognome<input name="cognome"
+                                    autocomplete="family-name" required maxlength="100"
+                                    placeholder="Il tuo cognome"></label><label>Email<input name="email" type="email"
+                                    autocomplete="email" required placeholder="nome@esempio.it"></label><label>Telefono
+                                (facoltativo)<input name="telefono" type="tel" autocomplete="tel"
+                                    placeholder="Il tuo numero"></label></div>
+                    </div>
+                    <div class="booking-form-submit">
+                        <p>Controlla le informazioni inserite prima di confermare.</p><button type="submit">Conferma
+                            prenotazione <span aria-hidden="true">→</span></button>
+                        <div id="message" aria-live="polite"></div>
+                    </div>
+                </form>
+            </section>
+            <aside class="booking-aside" aria-label="Informazioni utili">
+                <div class="booking-aside-photo"><span>ESPLORA · SCOPRI · VIVI</span><strong>Il Cilento ti
+                        aspetta.</strong></div>
+                <div class="booking-aside-body">
+                    <h2>Un'esperienza da ricordare</h2>
+                    <p>Scopri i luoghi più affascinanti del territorio e organizza la tua visita con semplicità.</p>
+                    <div class="booking-benefit"><span aria-hidden="true">✓</span>
+                        <div><strong>Scelta flessibile</strong><small>Seleziona date e orari disponibili.</small></div>
+                    </div>
+                    <div class="booking-benefit"><span aria-hidden="true">✓</span>
+                        <div><strong>Conferma immediata</strong><small>Ricevi un codice identificativo della
+                                prenotazione.</small></div>
+                    </div>
+                    <div class="booking-benefit"><span aria-hidden="true">✓</span>
+                        <div><strong>Ricevuta PDF</strong><small>Scarica o stampa la conferma della tua
+                                esperienza.</small></div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        <section id="conferma" class="panel booking-confirmation" hidden aria-live="polite"></section>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+        <script src="/js/ricevuta.js"></script>
+        <script src="/js/prenotazione.js"></script>
+    </main>
+        <footer class="home-footer">Cilento Explorer <span>·</span> 2026</footer>
+</body>
+
+</html>

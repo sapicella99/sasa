@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/navbar.js" defer></script>
+    <title>Attività ed esperienze | Cilento Explorer</title>
+    <script src="/js/catalogo.js" defer></script>
+</head>
+
+<body class="experience-page">
+    <header class="site-header">
+        <div class="nav-container"><a class="site-brand" href="/index.html"
+                aria-label="Cilento Explorer, torna alla homepage"><img src="/img/logo-cilento.svg" alt="" width="52"
+                    height="52"><span class="brand-copy"><strong>Cilento Explorer</strong><small>NATURA · STORIA ·
+                        ESPERIENZE</small></span></a><button class="menu-toggle" type="button" aria-expanded="false"
+                aria-controls="site-nav" aria-label="Apri il menu">☰</button>
+            <nav class="site-nav" id="site-nav" aria-label="Navigazione principale"><a href="/index.html"
+                    data-nav="home">Home</a><a href="/luoghi.html" data-nav="luoghi">Luoghi</a><a href="/attivita.html"
+                    data-nav="attivita">Attività</a><a href="/prenotazione.html" data-nav="prenotazione"
+                    class="nav-cta">Prenota ora <span aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main class="experience-main">
+        <section class="experience-hero" aria-labelledby="activities-title">
+            <div class="experience-hero-content"><span class="experience-kicker">IL CILENTO DA VIVERE</span>
+                <h1 id="activities-title">Esperienze che <em>lasciano il segno.</em></h1>
+                <p>Dai sentieri immersi nella natura ai tesori della storia: scegli l'esperienza perfetta per scoprire
+                    il territorio.</p><a class="experience-hero-link" href="#catalogo">Scopri le attività <span
+                        aria-hidden="true">↓</span></a>
+            </div>
+        </section>
+        <section class="experience-catalog" id="catalogo" aria-label="Catalogo delle attività">
+            <div class="experience-heading">
+                <div><span class="experience-kicker dark">SCEGLI LA TUA AVVENTURA</span>
+                    <h2>Trova la tua prossima esperienza</h2>
+                    <p>Esplora le attività disponibili e prenota il momento che preferisci.</p>
+                </div>
+            </div>
+            <div class="experience-filter-panel">
+                <div class="activity-controls" aria-label="Filtra le attività"><label for="activity-search">Cerca
+                        un'esperienza<input id="activity-search" type="search"
+                            placeholder="Es. trekking, Paestum, cultura…"></label><label
+                        for="activity-difficulty">Livello di difficoltà<select id="activity-difficulty">
+                            <option value="">Tutte le difficoltà</option>
+                        </select></label></div>
+            </div>
+            <p id="activity-count" class="muted experience-count" role="status" aria-live="polite">Caricamento
+                attività...</p>
+            <div id="results" class="grid activity-grid"></div>
+        </section>
+    </main>
+        <footer class="home-footer">Cilento Explorer <span>·</span> 2026</footer>
+</body>
+
+</html>

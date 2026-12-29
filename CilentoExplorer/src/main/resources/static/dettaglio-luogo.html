@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dettaglio luogo | Cilento Explorer</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/navbar.js" defer></script>
+</head>
+
+<body class="place-page">
+    <header class="site-header">
+        <div class="nav-container"><a class="site-brand" href="/index.html"
+                aria-label="Cilento Explorer, torna alla homepage"><img src="/img/logo-cilento.svg" alt="" width="52"
+                    height="52"><span class="brand-copy"><strong>Cilento Explorer</strong><small>NATURA · STORIA ·
+                        ESPERIENZE</small></span></a><button class="menu-toggle" type="button" aria-expanded="false"
+                aria-controls="site-nav" aria-label="Apri il menu">☰</button>
+            <nav class="site-nav" id="site-nav" aria-label="Navigazione principale"><a href="/index.html"
+                    data-nav="home">Home</a><a href="/luoghi.html" data-nav="luoghi">Luoghi</a><a href="/attivita.html"
+                    data-nav="attivita">Attività</a><a href="/prenotazione.html" data-nav="prenotazione"
+                    class="nav-cta">Prenota ora <span aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main class="place-main">
+        <div class="place-topbar">
+            <nav aria-label="Percorso di navigazione" class="place-breadcrumb">
+                <a href="/index.html">Home</a><span aria-hidden="true">/</span><a href="/luoghi.html">Luoghi</a><span
+                    aria-hidden="true">/</span><span aria-current="page">Dettaglio</span>
+            </nav>
+            <a href="/luoghi.html" class="place-back-link"><span class="place-back-icon"
+                    aria-hidden="true">←</span><span>Tutti i luoghi</span></a>
+        </div>
+        <div class="place-intro"><span class="place-intro-kicker">ESPLORA IL CILENTO</span>
+            <p>Ogni luogo racconta una storia. Scopri il territorio, lasciati ispirare e scegli la tua prossima
+                esperienza.</p>
+        </div>
+        <div id="place-detail" aria-live="polite">
+            <p class="place-loading">Caricamento del luogo...</p>
+        </div>
+        <section class="place-related" aria-labelledby="activities-title">
+            <div class="place-related-heading">
+                <div><span class="place-intro-kicker">DA VIVERE</span>
+                    <h2 id="activities-title">Esperienze in questo luogo</h2>
+                    <p>Scopri le attività disponibili e prenota la tua prossima avventura.</p>
+                </div><a class="place-related-all" href="/attivita.html">Tutte le attività <span
+                        aria-hidden="true">↗</span></a>
+            </div>
+            <div id="related-activities" class="grid"></div>
+        </section>
+    </main>
+    <dialog id="photo-dialog" class="photo-dialog" aria-label="Fotografia ingrandita">
+        <form method="dialog"><button type="submit" class="photo-close" aria-label="Chiudi fotografia">✕</button></form>
+        <img id="photo-enlarged" alt="">
+        <p id="photo-caption"></p>
+    </dialog>
+        <footer class="home-footer">Cilento Explorer <span>·</span> 2026</footer>
+    <script src="/js/dettaglio-luogo.js" defer></script>
+</body>
+
+</html>
